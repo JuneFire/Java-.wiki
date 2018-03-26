@@ -7,3 +7,4 @@
 4. 多态性：多态性是指允许不同子类型的对象对同一消息作出不同的响应。简单的说就是用同样的对象引用调用同样的方法但是做了不同的事情。即一个引用变量倒底会指向哪个类的实例对象，该引用变量发出的方法调用到底是哪个类中实现的方法，必须在由程序运行期间才能决定。
 
 [HashMap和Hashtable的区别](http://www.importnew.com/7010.html)
+[ HashMap、LinkedHashMap、ConcurrentHashMap、ArrayList、LinkedList的底层实现。](https://blog.csdn.net/Forgetomorrow/article/details/79268770)
