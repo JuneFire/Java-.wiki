@@ -2,4 +2,10 @@
 * [SQL优化（二）](http://www.jasongj.com/2015/03/15/count_distinct/)
 * [SQL优化（三） PostgreSQL Table Partitioning](http://www.jasongj.com/2015/12/13/SQL3_partition/)
 * [SQL优化（四）PostgreSQL存储过程](http://www.jasongj.com/2015/12/27/SQL4_%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B_Store%20Procedure/)
-* 
+* [Mysql索引的数据结构](https://www.cnblogs.com/tgycoder/p/5410057.html)
+* [提高SQL查询效率(SQL优化)](https://www.cnblogs.com/exe19/p/5786806.html)
+* [SQL关键字的执行顺序](https://blog.csdn.net/tterminator/article/details/40861019)
+* [关于sql和MySQL的语句执行顺序](https://blog.csdn.net/u014044812/article/details/51004754)
+* [有哪几种索引](https://www.cnblogs.com/-619569179/p/6525684.html)
+* [什么时候该（不该）建索引](https://blog.csdn.net/engchina/article/details/48245631)
+* [Explain包含哪些列](https://blog.csdn.net/l_ieluil/article/details/62885392)
